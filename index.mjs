@@ -1,6 +1,10 @@
 import express from "express";       // Server
-//import fetch from "node-fetch";      // HTTP requests
 import mysql from 'mysql2/promise';  // Database
+
+
+// Hide database credentials
+const dotenv = (await import("dotenv")).default;
+dotenv.config();
 
 
 // Server to listen on
@@ -17,10 +21,10 @@ app.use(express.urlencoded({extended:true}));
 
 // Setting up database connection pool
 const pool = mysql.createPool({
-    host: "bbj31ma8tye2kagi.cbetxkdyhwsb.us-east-1.rds.amazonaws.com",
-    user: "p6bv3yb4ed63sgk8",
-    password: "vdmwjfwg882upihy",
-    database: "c0jiuxq4r1opzqu8",
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
     connectionLimit: 10,
     waitForConnections: true
 });
