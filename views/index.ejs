@@ -1,0 +1,67 @@
+<%- include("partials/header.ejs") %>
+
+<body>
+    <main class="page-container">
+        <h1>Quote Finder</h1>
+
+        <section class="search-section">
+            <h2>Search by Keyword</h2>
+            <form action="/searchByKeyword" class="search-form">
+                <label for="keyword">Keyword</label>
+                <input type="text" id="keyword" name="keyword" placeholder="Enter a keyword">
+                <button type="submit">Search by Keyword</button>
+            </form>
+        </section>
+
+        <section class="search-section">
+            <h2>Search by Author</h2>
+            <form action="/searchByAuthor" class="search-form">
+                <label for="authorId">Author</label>
+                <select id="authorId" name="authorId">
+                    <% for (author of authors) { %>
+                        <option value="<%= author.authorId %>">
+                            <%= author.firstName  %> <%= author.lastName  %>
+                        </option>
+                    <% } %>
+                </select>
+                <button type="submit">Search by Author</button>
+            </form>
+        </section>
+
+        <section class="search-section">
+            <h2>Search by Category</h2>
+            <form action="/searchByCategory" class="search-form">
+                <label for="categoryId">Category</label>
+                <select id="categoryId" name="categoryId">
+                    <% for (category of categories) { %>
+                        <option value="<%= category.category %>">
+                            <%= category.category %>
+                        </option>
+                    <% } %>
+                </select>
+                <button type="submit">Search by Category</button>
+            </form>
+        </section>
+
+        <section class="search-section">
+            <h2>Search by Number of Likes</h2>
+            <form action="/searchByLikes" class="search-form likes-row">
+                <div class="likes-field">
+                    <label for="minLikes">Min Likes</label>
+                    <input type="number" id="minLikes" name="minLikes" min="0">
+                </div>
+
+                <div class="likes-field">
+                    <label for="maxLikes">Max Likes</label>
+                    <input type="number" id="maxLikes" name="maxLikes" min="0">
+                </div>
+
+                <button type="submit">Search by # of Likes</button>
+            </form>
+        </section>
+    </main>
+
+    <%- include("partials/footer.ejs") %>
+</body>
+
+</html>

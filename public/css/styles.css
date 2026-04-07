@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ee;
+    color: #2f2a24;
+}
+
+h1 {
+    font-family: "Style Script", cursive;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 4rem;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.search-section {
+    padding: 20px 0;
+    border-bottom: 1px solid #d8cbbd;
+}
+
+.search-section h2 {
+    margin-bottom: 12px;
+    color: #6b4226;
+}
+
+/* FORM LAYOUT */
+.search-form {
+    display: grid;
+    grid-template-columns: 140px 1fr 190px;
+    gap: 12px;
+    align-items: end;
+}
+
+/* INPUTS */
+input,
+select {
+    padding: 10px;
+    border: 1px solid #bca693;
+    border-radius: 6px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.likes-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 190px;
+    gap: 12px;
+    align-items: end;
+}
+
+/* BUTTONS (generic) */
+button {
+    padding: 10px 14px;
+    background-color: #6b4226;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background-color: #52311b;
+}
+
+/* LINKS (generic) */
+a {
+    color: #6b4226;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* RESULTS */
+.quote-item {
+    padding: 16px 0;
+
+}
+
+.quote-text {
+    margin: 0 0 8px;
+    font-size: 1.4rem;
+    font-family: "Charm", cursive;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.quote-author {
+    margin: 0;
+    font-family: "Charm", cursive;
+    font-size: 1.3em;
+}
+
+/* FOOTER */
+.footer-content {
+    margin-top: 40px;
+    padding: 20px 0;
+    background-color: #2f2a24;
+    color: #f3ece4;
+    text-align: center;
+}
+
+/* MODAL */
+.modal-content {
+    background-color: #f7f3ee;
+    color: #2f2a24;
+    border: 1px solid #d8cbbd;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.modal-header,
+.modal-footer {
+    background-color: #efe4d7;
+    border-color: #d8cbbd;
+}
+
+.modal-title {
+    color: #6b4226;
+    font-weight: 600;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.modal-body h2 {
+    margin-bottom: 16px;
+    color: #6b4226;
+    font-size: 2rem;
+    font-family: "Charm", cursive;
+    font-weight: 700;
+}
+
+.author-portrait {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+    border: 1px solid #bca693;
+}
+
+.author-detail {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.author-detail strong {
+    color: #6b4226;
+}
